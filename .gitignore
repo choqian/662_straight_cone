@@ -1,0 +1,16 @@
+# Python environments and caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+# Generated comparison plots
+/figures/
+# Generated CFD meshes, solution fields and restart histories
+/runs/
+cfd/runs/
+cfd/generated/
+# Editor and operating-system files
+.DS_Store
+Thumbs.db
+*.swp

@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-05",
+  "python": "3.12.16",
+  "grid_checks": [
+    {
+      "case": "isothermal",
+      "grid": "coarse",
+      "length_in": 6,
+      "cells": 11200,
+      "points": 11421,
+      "min_cell_area_m2": 1.1185479208333967e-09,
+      "mesh_sha256": "7f3192fec6439378b6717f080720d6b1197b9aef63e898b9a6c2c2c9e4445b4d"
+    },
+    {
+      "case": "isothermal",
+      "grid": "medium",
+      "length_in": 6,
+      "cells": 25200,
+      "points": 25531,
+      "min_cell_area_m2": 4.223792463588651e-10,
+      "mesh_sha256": "6847908844cba7d57528c1356ca1114d0912d20c60520d7b9f2d295809bf010b"
+    },
+    {
+      "case": "isothermal",
+      "grid": "fine",
+      "length_in": 6,
+      "cells": 56700,
+      "points": 57196,
+      "min_cell_area_m2": 1.5956555646082402e-10,
+      "mesh_sha256": "68f0a663aa837451a30b6e5541e4966be8b746f0444a54d3fdd842fd0d8c4f10"
+    },
+    {
+      "case": "adiabatic",
+      "grid": "medium",
+      "length_in": 6,
+      "cells": 25200,
+      "points": 25531,
+      "min_cell_area_m2": 4.223792463588651e-10,
+      "mesh_sha256": "6847908844cba7d57528c1356ca1114d0912d20c60520d7b9f2d295809bf010b"
+    },
+    {
+      "case": "adiabatic",
+      "grid": "fine",
+      "length_in": 6,
+      "cells": 56700,
+      "points": 57196,
+      "min_cell_area_m2": 1.5956555646082402e-10,
+      "mesh_sha256": "68f0a663aa837451a30b6e5541e4966be8b746f0444a54d3fdd842fd0d8c4f10"
+    },
+    {
+      "case": "adiabatic",
+      "grid": "medium",
+      "length_in": 8,
+      "cells": 30120,
+      "points": 30492,
+      "min_cell_area_m2": 4.223792463588651e-10,
+      "mesh_sha256": "2c167a97d0c4ed359c11dc57faa153ecca85fb7a6c299f1659b0d6bf791eca5b"
+    },
+    {
+      "case": "adiabatic",
+      "grid": "fine",
+      "length_in": 8,
+      "cells": 67680,
+      "points": 68237,
+      "min_cell_area_m2": 1.5956555646082402e-10,
+      "mesh_sha256": "78d1ffa301d94294c20ef33b16e1239e6563279c75be7878e6e2e29898b983c7"
+    }
+  ],
+  "checks_passed": [
+    "reported cell and point counts",
+    "positive quadrilateral cell areas",
+    "five boundary markers",
+    "6 in and 8 in outlet coordinates",
+    "thermal boundary and freestream inputs",
+    "exact archived isothermal configuration Git blob SHA-1",
+    "fine 6 in mesh SHA-256 matches archived original",
+    "staged-runner dry-run commands",
+    "sample_solution extraction matches original 298 K field at all three stations (2e-6 absolute tolerance)",
+    "runner subprocess sequencing, case working directory and relative executable resolution tested with non-CFD stub"
+  ],
+  "su2_solver_run": false,
+  "reason": "SU2_CFD not available in packaging environment; no claim of fresh-run convergence."
+}

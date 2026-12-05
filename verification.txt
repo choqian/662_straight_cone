@@ -1,0 +1,55 @@
+Public code relocation checks — 2026-12-05
+Command: python verify.py (from repository root, no raw-field arguments)
+Scope: reduced-model recomputation and archived station-data checks; SU2 was not rerun.
+
+Crossed boundary conditions at mid-length: {
+  "A": {
+    "Te": 59.40116585035499,
+    "Ue": 862.9504742065454,
+    "pe": 293.5575770017324,
+    "Tinf": 52.43902439024391,
+    "pinf": 190.00838707621165,
+    "Taw": 372.3022618050088,
+    "recovery_factor": 0.8443121432710895,
+    "q298": 1454.854757170651,
+    "tau298": 13.502593241364288
+  },
+  "B": {
+    "Te": 63.669962916549835,
+    "Ue": 881.0754193005882,
+    "pe": 953.8491560021916,
+    "Tinf": 56.35129144637487,
+    "pinf": 622.8480289861654,
+    "Taw": 389.7389146985021,
+    "recovery_factor": 0.8440165673980947,
+    "q298": 3267.2828410126253,
+    "tau298": 25.072345384592698
+  }
+}
+Journal shock-angle comparison (zero incidence): calculated 15.16130 deg, Table 2 experiment 15.2 deg
+Tunnel Mach sensitivity at fixed reservoir state, low / nominal / high (K): [389.95844908513, 389.7389146985021, 389.52717180596585]
+Tunnel total-temperature sensitivity (810 +/- 3 deg R), low / nominal / high wall temperatures (K): [388.3041876090888, 389.7389146985021, 391.17361702379685]
+Blasius and Crocco {'fpp_zero': 0.33205733621526234, 'published_fpp_zero': 0.332057, 'max_crocco_error': 6.6844307866631425e-12, 'linear_pr1_wall': {'C_wall': 1.0, 'Cf_sqrt_Re': 1.1502803547016307, 'H_sqrt_Re': 1.2780641982959706}, 'nodes': 1492} first-order Crocco 8.096900927512252e-11
+x/L 0.25 tau: gap reduction 19.822% ; corrected minus CFD -0.0158 Pa
+x/L 0.25 q: gap reduction 29.509% ; corrected minus CFD +13.0480 W_m2
+x/L 0.50 tau: gap reduction 19.825% ; corrected minus CFD -0.0102 Pa
+x/L 0.50 q: gap reduction 29.640% ; corrected minus CFD +6.7234 W_m2
+x/L 0.75 tau: gap reduction 19.914% ; corrected minus CFD -0.0049 Pa
+x/L 0.75 q: gap reduction 29.899% ; corrected minus CFD +4.9281 W_m2
+delta99 station 5 minus 1, local-edge prediction +0.08555 K
+delta99_5 station 5 minus 1, local-edge prediction +0.27381 K
+1.25_delta99 station 5 minus 1, local-edge prediction -0.04481 K
+1.50_delta99 station 5 minus 1, local-edge prediction -0.04022 K
+2.00_delta99 station 5 minus 1, local-edge prediction -0.02625 K
+NASA station 4 and 5 relative to 1: +3.00000, +3.66000 K
+SU2 station 4 and 5 relative to 1: +0.43638, +0.48336 K
+first-order curvature station 4 and 5 relative to 1: +0.56436, +0.63115 K
+All selected station and limiting-case checks passed.
+
+Additional relocated-path checks:
+- python figures.py: both comparison plots generated successfully in figures/.
+- python digitize_nasa.py: maximum reconstruction differences 0.00303432 in and 0.0196780 K; source station data retained.
+- python cfd/prepare_cases.py: smoke isothermal mesh/configuration generated successfully (3300 cells).
+- python cfd/run_case.py --dry-run: staged commands accepted from the new directory layout.
+- python cfd/sample_solution.py --help: relocated sampling imports loaded successfully.
+- Historical full grid checks remain in cfd/validation.json; no full CFD solution was rerun for this directory move.

@@ -1,0 +1,151 @@
+{
+  "source": {
+    "title": "An Experimental Investigation of Wall-Cooling Effects on Hypersonic Boundary-Layer Stability in a Quiet Wind Tunnel",
+    "authors": "A. E. Blanchard and G. V. Selby",
+    "report": "NASA CR-198287 (1996)",
+    "url": "https://ntrs.nasa.gov/api/citations/19960015932/downloads/19960015932.pdf",
+    "figure": "4.1",
+    "pdf_page_1based": 59,
+    "printed_page": 49,
+    "pdf_embedded_image_xref": 406,
+    "original_raster_width_px": 2560,
+    "original_raster_height_px": 3300,
+    "raster_sha256": "569814e6cdce6fd2e1b641911360f39714d83bd8dbebef279a4a710c050160ff",
+    "image_provenance": "Exact original embedded raster extracted with PyMuPDF; includes printed Figures 4.1 and 4.2. Only Figure 4.1 is calibrated."
+  },
+  "method": {
+    "status": "Independent reconstruction of the archived digitization; not a recovery of undocumented original calibration parameters",
+    "pixel_convention": "Upper-left origin, x rightward, y downward",
+    "frame_line_detection": "Pixels below 128 in the documented windows; retain contiguous line widths of 2 to 5 pixels and fit their centers by least squares",
+    "frame_lines": {
+      "top": {
+        "direction": "horizontal",
+        "band": [
+          610,
+          642
+        ],
+        "along": [
+          735,
+          1855
+        ],
+        "number_of_line_centers": 1025,
+        "slope": 0.0043785448132731865,
+        "intercept_px": 619.3691407414732,
+        "equation": "y = slope*x + intercept",
+        "max_residual_px": 1.1750433328094232
+      },
+      "bottom": {
+        "direction": "horizontal",
+        "band": [
+          1400,
+          1435
+        ],
+        "along": [
+          735,
+          1855
+        ],
+        "number_of_line_centers": 871,
+        "slope": 0.003120128541081773,
+        "intercept_px": 1416.5350991465073,
+        "equation": "y = slope*x + intercept",
+        "max_residual_px": 0.9157596181860299
+      },
+      "left": {
+        "direction": "vertical",
+        "band": [
+          710,
+          750
+        ],
+        "along": [
+          640,
+          1405
+        ],
+        "number_of_line_centers": 645,
+        "slope": -0.007627274460343227,
+        "intercept_px": 734.3744218027966,
+        "equation": "x = slope*y + intercept",
+        "max_residual_px": 1.3977708722931084
+      },
+      "right": {
+        "direction": "vertical",
+        "band": [
+          1845,
+          1885
+        ],
+        "along": [
+          640,
+          1405
+        ],
+        "number_of_line_centers": 620,
+        "slope": -0.00654485071876967,
+        "intercept_px": 1872.2535523635381,
+        "equation": "x = slope*y + intercept",
+        "max_residual_px": 1.5136903050997716
+      }
+    },
+    "corners": [
+      {
+        "name": "bottom_left",
+        "pixel_x": 723.5529006514456,
+        "pixel_y": 1418.7926772028125,
+        "x_in": 0.0,
+        "T_R": 700.0
+      },
+      {
+        "name": "bottom_right",
+        "pixel_x": 1862.9444988303007,
+        "pixel_y": 1422.3477254477589,
+        "x_in": 20.0,
+        "T_R": 700.0
+      },
+      {
+        "name": "top_left",
+        "pixel_x": 729.6259565207761,
+        "pixel_y": 622.5638406890267,
+        "x_in": 0.0,
+        "T_R": 820.0
+      },
+      {
+        "name": "top_right",
+        "pixel_x": 1868.1463384733518,
+        "pixel_y": 627.548903202231,
+        "x_in": 20.0,
+        "T_R": 820.0
+      }
+    ],
+    "mapping": "[x_in,T_R] = [pixel_x,pixel_y,1] @ affine_matrix; affine fit corrects small scan rotation/shear",
+    "affine_matrix": [
+      [
+        0.017559471947368076,
+        0.0005654844072859771
+      ],
+      [
+        0.00012444461981352302,
+        -0.15084177081616357
+      ],
+      [
+        -12.885543177530417,
+        913.5500614515416
+      ]
+    ],
+    "corner_residual_x_in_max": 0.0037848688558170807,
+    "corner_residual_T_R_max": 0.05411875628908547,
+    "conversion": "T_K = (5/9)*T_R; no additive offset",
+    "marker_centers": "The five visible open-circle centers retained in data/nasa_digitization.csv; the overlay allows their independent inspection",
+    "independence": "No archived x_in or T_exp values are used to fit the axes or coordinate mapping"
+  },
+  "readout": {
+    "combined_coordinate_bound_px": 3.0,
+    "unrounded_x_in_bound": 0.053051749701544804,
+    "unrounded_T_K_bound": 0.25234542537241594,
+    "reported_x_in_bound": 0.06,
+    "reported_T_K_bound": 0.3,
+    "interpretation": "Conservative image-reading envelope, not a statistical confidence interval or the experimental measurement uncertainty",
+    "experimental_scatter": "Original report gives a stationwise standard deviation below 1% over 18 runs. This is distinct from image readout and does not supply paired endpoint covariance."
+  },
+  "check_against_archived_report": {
+    "max_x_difference_in": 0.0030343170175108902,
+    "max_T_difference_K": 0.01967799579807661,
+    "decision": "Retain existing station data: independent calibration reproduces all five points within the stated image-reading envelope"
+  }
+}

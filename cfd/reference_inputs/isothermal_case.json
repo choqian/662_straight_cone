@@ -1,0 +1,16 @@
+{
+  "case": "baseline",
+  "grid": "fine",
+  "wall_temperature": 298.0,
+  "startup_limit": 350,
+  "iteration_limit": 5000,
+  "cfl": 8,
+  "refine_limit": 4000,
+  "refine_cfl": 24,
+  "check_limit": 4000,
+  "check_cfl": 64,
+  "cells": 56700,
+  "points": 57196,
+  "first_normal_m_at_half_length": 2.119641142224004e-06
+}
+

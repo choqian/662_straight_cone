@@ -1,0 +1,85 @@
+{
+  "source_repository": "choqian/662_project_2026NOV",
+  "source_commit": "007e7bdd7405b0cf9a21cd6e68dfb6d3ea080427",
+  "scope": "Selected archived inputs plus portable fresh-run recipe. Original mapped restart trajectories and raw volumes are not redistributed.",
+  "exact_archived_inputs": [
+    {
+      "path": "reference_inputs/isothermal_final.cfg",
+      "source_path": "report/deviation_validation/inputs/presentation/case.cfg",
+      "git_blob_sha1": "f2adbfbca6dcb560ab386f043c1a23afa000eeb9",
+      "sha256": "d2350261e0d44a0ec06c149b789070d5f2858de270caf42461e8211f4ab8374e"
+    },
+    {
+      "path": "reference_inputs/isothermal_case.json",
+      "source_path": "report/deviation_validation/inputs/presentation/case.json",
+      "git_blob_sha1": "3c57dac33e7d92902454c565f55e2c1f518716c5",
+      "sha256": "b4141bf2001e6e2baa0d49767b153176041485becb1e79bc7dcb1ecbb743d949"
+    }
+  ],
+  "original_fields_not_included": {
+    "isothermal_final_sha256": "415bb0cd96f6017e8dfa3262c539c1c68cc4219045feb351a02ec30fc583461b",
+    "adiabatic_fine_8in_sha256": "ef0aee0ff189705bc68b641c13e87e49137c814cf1f5861818add5869b7109d1"
+  },
+  "original_isothermal_fine_mesh_sha256": "68f0a663aa837451a30b6e5541e4966be8b746f0444a54d3fdd842fd0d8c4f10",
+  "generated_meshes": [
+    {
+      "case": "isothermal",
+      "grid": "coarse",
+      "length_in": 6,
+      "cells": 11200,
+      "mesh_sha256": "7f3192fec6439378b6717f080720d6b1197b9aef63e898b9a6c2c2c9e4445b4d"
+    },
+    {
+      "case": "isothermal",
+      "grid": "medium",
+      "length_in": 6,
+      "cells": 25200,
+      "mesh_sha256": "6847908844cba7d57528c1356ca1114d0912d20c60520d7b9f2d295809bf010b"
+    },
+    {
+      "case": "isothermal",
+      "grid": "fine",
+      "length_in": 6,
+      "cells": 56700,
+      "mesh_sha256": "68f0a663aa837451a30b6e5541e4966be8b746f0444a54d3fdd842fd0d8c4f10"
+    },
+    {
+      "case": "adiabatic",
+      "grid": "medium",
+      "length_in": 6,
+      "cells": 25200,
+      "mesh_sha256": "6847908844cba7d57528c1356ca1114d0912d20c60520d7b9f2d295809bf010b"
+    },
+    {
+      "case": "adiabatic",
+      "grid": "fine",
+      "length_in": 6,
+      "cells": 56700,
+      "mesh_sha256": "68f0a663aa837451a30b6e5541e4966be8b746f0444a54d3fdd842fd0d8c4f10"
+    },
+    {
+      "case": "adiabatic",
+      "grid": "medium",
+      "length_in": 8,
+      "cells": 30120,
+      "mesh_sha256": "2c167a97d0c4ed359c11dc57faa153ecca85fb7a6c299f1659b0d6bf791eca5b"
+    },
+    {
+      "case": "adiabatic",
+      "grid": "fine",
+      "length_in": 8,
+      "cells": 67680,
+      "mesh_sha256": "78d1ffa301d94294c20ef33b16e1239e6563279c75be7878e6e2e29898b983c7"
+    }
+  ],
+  "representative_generated_input": {
+    "path": "reference_inputs/adiabatic_fine_8in_generated.cfg",
+    "kind": "reconstructed nominal setup; not archived original input"
+  },
+  "shared_source_modules": {
+    "solver/prepare.py": "108fa2a6445b3773a1e626b1e8f800814bdde5e3f5835d3a35612eda10b72130",
+    "solver/physics.py": "39c88506be10d3b36fa5111a9d241dcc745b202a8415d27f351a3d11d67b2eab",
+    "solver/edge_sampling.py": "f65b11872e9271c6cbce40b1cf8d43443e925c3cec2037268dd79bb838d2e4d9",
+    "solver/postprocess.py": "e7065730acb48555def85f06389182186f0cdcad4b55a18dad7d63ee93279710"
+  }
+}
